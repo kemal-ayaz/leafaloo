@@ -1,0 +1,14 @@
+:root{--yazi:#4a3b32;--koyu:#2f6b3c;--zemin:#fdf6e6;--kart:#fffdf7}
+*{box-sizing:border-box}
+body{margin:0;background:var(--zemin);color:var(--yazi);font:17px/1.6 system-ui,-apple-system,"Segoe UI",sans-serif}
+main{max-width:760px;margin:0 auto;padding:24px 18px 60px}
+header{display:flex;align-items:center;gap:14px;margin-bottom:18px}
+header img{width:64px;height:64px;border-radius:16px}
+header b{font-size:26px;color:var(--koyu)}
+nav a{display:inline-block;margin:0 8px 8px 0;padding:8px 14px;border-radius:20px;background:#dff0d3;color:#24552f;text-decoration:none;font-weight:600}
+.kapak{width:100%;height:auto;border-radius:20px;margin:10px 0}
+section{background:var(--kart);border-radius:20px;padding:10px 22px 20px;margin-top:20px}
+h1{font-size:26px;color:var(--koyu);line-height:1.25}h2{font-size:19px;color:var(--koyu);margin-bottom:4px}
+.kutu{background:#fff0c9;border-radius:14px;padding:12px 16px}
+a{color:#24653a}
+.tarih{font-size:15px}
